@@ -1,0 +1,85 @@
+{
+ "gravity_m_s2": 9.81,
+ "tool": {
+  "mass_kg": 0.8,
+  "com_offset_m": 0.05,
+  "inertia_kgm2": [
+   0.0015,
+   0.0012,
+   0.0015
+  ]
+ },
+ "tcp_offset_m": 0.1,
+ "payload": {
+  "rated_kg": 6.0,
+  "com_offset_from_tcp_m": [
+   0.03,
+   0.0,
+   0.0
+  ],
+  "inertia_kgm2": [
+   0.0272,
+   0.065,
+   0.0522
+  ]
+ },
+ "pose_S_deg": [
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "allowed_frames": [
+  [
+   25,
+   32
+  ],
+  [
+   25,
+   32
+  ],
+  [
+   20,
+   25
+  ],
+  [
+   17,
+   20
+  ],
+  [
+   14,
+   17
+  ],
+  [
+   14,
+   17
+  ]
+ ],
+ "motor_derating": {
+  "winding_max_C": 125.0,
+  "ambient_C": 40.0,
+  "rated_ambient_C": 25.0
+ },
+ "gear_life": {
+  "rated_hours": 7000.0,
+  "rated_input_rpm": 2000.0,
+  "required_hours": 20000.0
+ },
+ "brake_factor": 1.5,
+ "inertia_ratio_max": 10.0,
+ "arm_mass_max_kg": 30.0,
+ "bus": {
+  "voltage_V": 48.0,
+  "current_max_A": 12.0
+ },
+ "tcp_deflection_max_mm": 4.5,
+ "cycles": [
+  "C1.csv",
+  "C2.csv",
+  "C3.csv",
+  "C4.csv"
+ ],
+ "sample_rate_hz": 100
+}

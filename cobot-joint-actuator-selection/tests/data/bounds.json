@@ -1,0 +1,5 @@
+{
+ "certified_min_cost_usd": 7900.0,
+ "naive_baseline_cost_usd": 9475.0,
+ "note": "certified_min_cost_usd: minimum total module cost over every combination of frame, motor, gear series and ratio at all six joints that meets every hard requirement (exhaustive search). naive_baseline_cost_usd: compliant oversized baseline (largest allowed frame, standard gear, smaller motor of the frame, lowest ratio meeting the hard requirements)."
+}
